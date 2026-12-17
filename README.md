@@ -1,0 +1,2 @@
+# AIGC_SUZHOU
+AIGC短视频生成大赛
